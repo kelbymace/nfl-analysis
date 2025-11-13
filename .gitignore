@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+.env
+.env.*
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.egg
+*.sqlite3
+*.log
+.DS_Store
+# byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code settings
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac files
+.DS_Store
+
+# OneDrive temp files
+~$*
+
+# Data files (if any large data files should be ignored, add here)
+# nfl_games.csv
